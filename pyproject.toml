@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spending-agent"
+version = "0.1.0"
+description = "A personal-finance spending Q&A agent: multi-step agent loop over your own statement CSVs"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Rihui Tan" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.39"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+spending-agent = "spending_agent.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["spending_agent*"]

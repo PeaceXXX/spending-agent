@@ -1,0 +1,66 @@
+date,merchant,category,amount,description
+2026-09-01,DoorDash,dining,24.67,DoorDash purchase
+2026-09-01,Safeway,groceries,87.60,Safeway purchase
+2026-09-03,Spotify,subscriptions,11.99,Monthly Spotify charge
+2026-09-04,Trader Joe's,groceries,85.19,Trader Joe's purchase
+2026-09-04,Uber,transport,24.70,Uber purchase
+2026-09-06,Starbucks,dining,8.83,Starbucks purchase
+2026-09-07,iCloud+,subscriptions,2.99,Monthly iCloud+ charge
+2026-09-08,Trader Joe's,groceries,37.53,Trader Joe's purchase
+2026-09-09,Safeway,groceries,44.78,Safeway purchase
+2026-09-10,Xfinity,utilities,81.00,Monthly Xfinity charge
+2026-09-13,Shell,transport,44.43,Shell purchase
+2026-09-14,DoorDash,dining,20.45,DoorDash purchase
+2026-09-15,Netflix,subscriptions,15.49,Monthly Netflix charge
+2026-09-18,Uber,transport,13.05,Uber purchase
+2026-09-19,City Water,utilities,45.73,Monthly water bill
+2026-09-21,Trader Joe's,groceries,82.71,Trader Joe's purchase
+2026-09-23,Blue Bottle Coffee,dining,6.58,Blue Bottle Coffee purchase
+2026-09-23,Costco,groceries,110.86,Costco purchase
+2026-09-24,Whole Foods,groceries,120.94,Whole Foods purchase
+2026-09-25,DoorDash,dining,32.49,DoorDash purchase
+2026-09-26,Chipotle,dining,16.11,Chipotle purchase
+2026-09-28,PG&E,utilities,83.23,Monthly PG&E charge
+2026-10-03,Spotify,subscriptions,11.99,Monthly Spotify charge
+2026-10-04,Whole Foods,groceries,56.27,Whole Foods purchase
+2026-10-07,iCloud+,subscriptions,2.99,Monthly iCloud+ charge
+2026-10-08,Chipotle,dining,12.60,Chipotle purchase
+2026-10-08,Whole Foods,groceries,60.95,Whole Foods purchase
+2026-10-09,Whole Foods,groceries,110.18,Whole Foods purchase
+2026-10-10,Xfinity,utilities,81.00,Monthly Xfinity charge
+2026-10-11,Chipotle,dining,16.64,Chipotle purchase
+2026-10-13,Clipper/BART,transport,3.71,Clipper/BART purchase
+2026-10-13,Trader Joe's,groceries,86.78,Trader Joe's purchase
+2026-10-15,Netflix,subscriptions,15.49,Monthly Netflix charge
+2026-10-15,Safeway,groceries,70.40,Safeway purchase
+2026-10-16,Lyft,transport,14.44,Lyft purchase
+2026-10-18,Blue Bottle Coffee,dining,7.61,Blue Bottle Coffee purchase
+2026-10-21,Safeway,groceries,38.89,Safeway purchase
+2026-10-21,Shell,transport,48.68,Shell purchase
+2026-10-21,Starbucks,dining,8.65,Starbucks purchase
+2026-10-22,Shake Shack,dining,24.52,Shake Shack purchase
+2026-10-23,DoorDash,dining,23.10,DoorDash purchase
+2026-10-28,Costco,groceries,117.79,Costco purchase
+2026-10-28,PG&E,utilities,99.27,Monthly PG&E charge
+2026-11-03,Spotify,subscriptions,11.99,Monthly Spotify charge
+2026-11-04,DoorDash,dining,20.68,DoorDash purchase
+2026-11-05,Trader Joe's,groceries,99.24,Trader Joe's purchase
+2026-11-07,iCloud+,subscriptions,2.99,Monthly iCloud+ charge
+2026-11-08,Trader Joe's,groceries,47.99,Trader Joe's purchase
+2026-11-09,Blue Bottle Coffee,dining,6.95,Blue Bottle Coffee purchase
+2026-11-10,Lyft,transport,12.75,Lyft purchase
+2026-11-10,Xfinity,utilities,81.00,Monthly Xfinity charge
+2026-11-12,Safeway,groceries,92.33,Safeway purchase
+2026-11-13,Costco,groceries,163.50,Costco purchase
+2026-11-15,Netflix,subscriptions,15.49,Monthly Netflix charge
+2026-11-16,City Water,utilities,44.72,Monthly water bill
+2026-11-16,Costco,groceries,133.43,Costco purchase
+2026-11-17,Costco,groceries,154.08,Costco purchase
+2026-11-18,Chipotle,dining,17.68,Chipotle purchase
+2026-11-19,Trader Joe's,groceries,92.82,Trader Joe's purchase
+2026-11-21,DoorDash,dining,41.33,DoorDash purchase
+2026-11-21,Lyft,transport,19.71,Lyft purchase
+2026-11-22,Starbucks,dining,7.03,Starbucks purchase
+2026-11-25,Chipotle,dining,17.09,Chipotle purchase
+2026-11-27,Uber,transport,25.78,Uber purchase
+2026-11-28,PG&E,utilities,104.09,Monthly PG&E charge
